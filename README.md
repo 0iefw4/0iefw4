@@ -30,7 +30,7 @@
 
 ---
 
-## 🚀 Мои проекты
+##   <img src="./assets/projects.gif" width="48" height="48" alt="Проекты" /> Мои проекты
 
 <div align="center">
 
@@ -48,7 +48,7 @@
 
 ---
 
-## 📊 Статистика GitHub
+##  Статистика GitHub
 
 <div align="center">
 
@@ -70,7 +70,7 @@
 ---
 
 
-## 🏆 Мои достижения
+##   <img src="./assets/achievements.gif" width="48" height="48" alt="Достижения" /> Мои достижения
 
 <div align="center">
 
@@ -111,7 +111,7 @@
 
 <div align="center">
 
-### Спасибо, что заглянул!
+###   <img src="./assets/thanks.gif" width="48" height="48" alt="Благодарность" /> Спасибо, что заглянул!
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Каждый+коммит+делает+нас+лучше%21" />
 
