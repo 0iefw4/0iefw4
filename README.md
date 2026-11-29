@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:123C69,100:00D4FF&height=220&section=header&text=IDVVS&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=Разработчик%20%7C%20Создатель%20идей&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Привет!+Я+idvvs+%F0%9F%91%8B;Добро+пожаловать+в+мой+профиль!;Создаю+сайты+и+веб-проекты+%F0%9F%9A%80;Превращаю+идеи+в+код+%E2%9C%A8" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Привет!+Я+idvvs;Добро+пожаловать+на+мой+GitHub" />
 
 <br/>
 
@@ -113,7 +113,7 @@
 
 ### 💙 Спасибо, что заглянул!
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Создавай.+Экспериментируй.+Развивайся.;Каждый+коммит+делает+нас+лучше!;Увидимся+в+следующем+проекте+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Каждый+коммит+делает+нас+лучше%21" />
 
 <br/>
 
