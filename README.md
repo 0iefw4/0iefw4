@@ -48,7 +48,7 @@
 
 ---
 
-##   <img src="./assets/github-stats.gif" width="112" height="112" alt="Анимированная статистика GitHub" /> Статистика GitHub
+##   <  <img src="./assets/github-stats.gif" width="48" height="48" alt="Статистика GitHub" /> Статистика GitHub
 
 <div align="center">
 
