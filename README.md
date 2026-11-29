@@ -20,7 +20,7 @@
 
 ---
 
-## 🛠️ Технологии и инструменты
+##  <img src="./assets/coding.gif" width="48" height="48" alt="Программирование" /> Технологии и инструменты
 
 <div align="center">
 
