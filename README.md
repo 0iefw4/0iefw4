@@ -76,11 +76,29 @@
 
 ## 🏆 Мои достижения
 
+
+## 🏆 Мои достижения
+
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=0iefw4&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
+<a href="https://github.com/0iefw4">
+  <img src="https://img.shields.io/github/followers/0iefw4?style=for-the-badge&logo=github&label=Подписчики&color=00D4FF" />
+</a>
+
+<a href="https://github.com/0iefw4?tab=repositories">
+  <img src="https://img.shields.io/badge/GitHub-Открытые%20проекты-161B22?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://github.com/0iefw4/salonveronika">
+  <img src="https://img.shields.io/github/stars/0iefw4/salonveronika?style=for-the-badge&logo=github&label=Звёзды%20Salon%20Veronika" />
+</a>
+
+<a href="https://github.com/0iefw4/shayrmasite">
+  <img src="https://img.shields.io/github/stars/0iefw4/shayrmasite?style=for-the-badge&logo=github&label=Звёзды%20Shayrma" />
+</a>
 
 </div>
+
 
 ---
 
