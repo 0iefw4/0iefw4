@@ -109,21 +109,6 @@
 ---
 
 
-## 📈 График активности
-
-<div align="center">
-
-<img
-  src="https://raw.githubusercontent.com/0iefw4/0iefw4/output/activity-graph.svg"
-  width="100%"
-  alt="График активности GitHub"
-/>
-
-</div>
-
-
----
-
 <div align="center">
 
 ### 💙 Спасибо, что заглянул!
