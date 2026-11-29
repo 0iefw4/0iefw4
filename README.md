@@ -48,7 +48,7 @@
 
 ---
 
-##   <  <img src="./assets/github-stats.gif" width="48" height="48" alt="Статистика GitHub" /> Статистика GitHub
+##   <img src="./assets/github-stats.gif" width="48" height="48" alt="Статистика GitHub" /> Статистика GitHub
 
 <div align="center">
 
@@ -59,7 +59,7 @@
 
 ---
 
-##   <img src="./assets/streak-flame.gif" width="112" height="112" alt="Анимированный огонёк серии активности" /> Серия активности
+##     <img src="./assets/streak-flame.gif" width="48" height="48" alt="Серия активности" /> Серия активности
 
 <div align="center">
 
@@ -98,7 +98,7 @@
 
 ---
 
-##   <img src="./assets/activity-snake.gif" width="112" height="112" alt="Анимированная змейка активности" /> Моя активность
+##    <img src="./assets/activity-snake.gif" width="48" height="48" alt="Змейка активности" /> Моя активность
 
 <div align="center">
 
