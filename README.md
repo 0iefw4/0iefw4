@@ -76,9 +76,6 @@
 
 ## 🏆 Мои достижения
 
-
-## 🏆 Мои достижения
-
 <div align="center">
 
 <a href="https://github.com/0iefw4">
