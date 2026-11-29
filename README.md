@@ -16,7 +16,7 @@
 
 ##   <img src="./assets/greeting.gif" width="48" height="48" alt="Приветствие" /> Обо мне
 
-Привет! Я **idvvs** — студент Колледжа предпринимательства №11<img src="./assets/kp11-logo-180px.png" height="30" align="center" alt="КП11" />
+Привет! Я **idvvs** — студент Колледжа предпринимательства №11<img src="./assets/kp11-logo-180px.png" height="35" align="center" alt="КП11" />
 
 
 ---
