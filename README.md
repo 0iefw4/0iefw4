@@ -117,7 +117,7 @@
 
 <br/>
 
-**⭐ Если тебе понравились мои проекты - поставь им звезду!**
+**Если тебе понравились мои проекты - поставь им звезду!**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:123C69,100:050816&height=120&section=footer" width="100%"/>
 
