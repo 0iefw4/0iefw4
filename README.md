@@ -109,13 +109,15 @@
 
 ---
 
+
 ## 📈 График активности
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=0iefw4&bg_color=0D1117&color=00D4FF&line=0077FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=0iefw4&bg_color=0D1117&color=00D4FF&line=0077FF&point=FFFFFF&area=true&hide_border=true&custom_title=Моя%20активность%20на%20GitHub" width="100%" />
 
 </div>
+
 
 ---
 
