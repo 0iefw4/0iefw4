@@ -74,27 +74,31 @@
 
 ---
 
+
 ## 🏆 Мои достижения
 
 <div align="center">
 
 <a href="https://github.com/0iefw4">
-  <img src="https://img.shields.io/github/followers/0iefw4?style=for-the-badge&logo=github&label=Подписчики&color=00D4FF" />
+  <img src="https://img.shields.io/badge/GITHUB-0iefw4-161B22?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://github.com/0iefw4?tab=repositories">
-  <img src="https://img.shields.io/badge/GitHub-Открытые%20проекты-161B22?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/МОИ_ПРОЕКТЫ-ОТКРЫТЬ-00D4FF?style=for-the-badge&logo=github&logoColor=black" />
 </a>
 
-<a href="https://github.com/0iefw4/salonveronika">
-  <img src="https://img.shields.io/github/stars/0iefw4/salonveronika?style=for-the-badge&logo=github&label=Звёзды%20Salon%20Veronika" />
+<a href="https://0iefw4.github.io">
+  <img src="https://img.shields.io/badge/МОЙ_САЙТ-ОТКРЫТЬ-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
-<a href="https://github.com/0iefw4/shayrmasite">
-  <img src="https://img.shields.io/github/stars/0iefw4/shayrmasite?style=for-the-badge&logo=github&label=Звёзды%20Shayrma" />
+<br/><br/>
+
+<a href="https://github.com/0iefw4?tab=repositories">
+  <img src="https://img.shields.io/badge/BUILDING-NEW_PROJECTS-00D4FF?style=flat-square" />
 </a>
 
 </div>
+
 
 
 ---
