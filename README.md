@@ -113,7 +113,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=0iefw4&bg_color=0D1117&color=00D4FF&line=0077FF&point=FFFFFF&area=true&hide_border=true&custom_title=Моя%20активность%20на%20GitHub" width="100%" />
+<img
+  src="https://raw.githubusercontent.com/0iefw4/0iefw4/output/activity-graph.svg"
+  width="100%"
+  alt="График активности GitHub"
+/>
 
 </div>
 
