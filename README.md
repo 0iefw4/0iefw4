@@ -48,7 +48,7 @@
 
 ---
 
-##  Статистика GitHub
+##   <img src="./assets/github-stats.gif" width="112" height="112" alt="Анимированная статистика GitHub" /> Статистика GitHub
 
 <div align="center">
 
@@ -59,7 +59,7 @@
 
 ---
 
-## 🔥 Серия активности
+##   <img src="./assets/streak-flame.gif" width="112" height="112" alt="Анимированный огонёк серии активности" /> Серия активности
 
 <div align="center">
 
@@ -98,7 +98,7 @@
 
 ---
 
-## 🐍 Моя активность
+##   <img src="./assets/activity-snake.gif" width="112" height="112" alt="Анимированная змейка активности" /> Моя активность
 
 <div align="center">
 
