@@ -111,7 +111,7 @@
 
 <div align="center">
 
-### 💙 Спасибо, что заглянул!
+### Спасибо, что заглянул!
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Каждый+коммит+делает+нас+лучше%21" />
 
